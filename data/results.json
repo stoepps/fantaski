@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:48:41Z",
+  "updated": "2026-12-03T11:18:58Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -1351,8 +1351,8 @@
       "place": "Killington",
       "disc": "Slalom",
       "g": "w",
-      "source": "https://www.ski-db.com/db/27/95202703wc.php",
-      "provisional": true,
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131584",
+      "provisional": false,
       "results": [
         {
           "rank": 1,
