@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:18:58Z",
+  "updated": "2026-12-04T21:26:46Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -1515,6 +1515,197 @@
           "first": "Alice",
           "last": "Pazzaglia",
           "nat": "ITA"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-m-abfahrt-beaver-creek",
+      "date": "2026-12-04",
+      "place": "Beaver Creek",
+      "disc": "Abfahrt",
+      "g": "m",
+      "source": "https://ran.joyn.de/sports/ticker/ma12539442",
+      "provisional": true,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Marco",
+          "last": "Odermatt",
+          "nat": "SUI"
+        },
+        {
+          "rank": 2,
+          "first": "Marco",
+          "last": "Schwarz",
+          "nat": "AUT"
+        },
+        {
+          "rank": 3,
+          "first": "Stefan",
+          "last": "Rogentin",
+          "nat": "SUI"
+        },
+        {
+          "rank": 4,
+          "first": "Giovanni",
+          "last": "Franzoni",
+          "nat": "ITA"
+        },
+        {
+          "rank": 5,
+          "first": "Nils",
+          "last": "Allegre",
+          "nat": "FRA"
+        },
+        {
+          "rank": 6,
+          "first": "Raphael",
+          "last": "Haaser",
+          "nat": "AUT"
+        },
+        {
+          "rank": 7,
+          "first": "Cameron",
+          "last": "Alexander",
+          "nat": "CAN"
+        },
+        {
+          "rank": 8,
+          "first": "Vincent",
+          "last": "Kriechmayr",
+          "nat": "AUT"
+        },
+        {
+          "rank": 9,
+          "first": "Blaise",
+          "last": "Giezendanner",
+          "nat": "FRA"
+        },
+        {
+          "rank": 10,
+          "first": "Ryan",
+          "last": "Cochran-Siegle",
+          "nat": "USA"
+        },
+        {
+          "rank": 11,
+          "first": "Miha",
+          "last": "Hrobat",
+          "nat": "SLO"
+        },
+        {
+          "rank": 12,
+          "first": "Alexis",
+          "last": "Monney",
+          "nat": "SUI"
+        },
+        {
+          "rank": 13,
+          "first": "Franjo",
+          "last": "von Allmen",
+          "nat": "SUI"
+        },
+        {
+          "rank": 14,
+          "first": "Jan",
+          "last": "Zabystran",
+          "nat": "CZE"
+        },
+        {
+          "rank": 15,
+          "first": "Fredrik",
+          "last": "Møller",
+          "nat": "NOR"
+        },
+        {
+          "rank": 16,
+          "first": "Lars",
+          "last": "Rösti",
+          "nat": "SUI"
+        },
+        {
+          "rank": 17,
+          "first": "Lenz",
+          "last": "Hächler",
+          "nat": "SUI"
+        },
+        {
+          "rank": 18,
+          "first": "Dominik",
+          "last": "Paris",
+          "nat": "ITA"
+        },
+        {
+          "rank": 19,
+          "first": "Adrian",
+          "last": "Smiseth Sejersted",
+          "nat": "NOR"
+        },
+        {
+          "rank": 20,
+          "first": "Brodie",
+          "last": "Seger",
+          "nat": "CAN"
+        },
+        {
+          "rank": 21,
+          "first": "Florian",
+          "last": "Schieder",
+          "nat": "ITA"
+        },
+        {
+          "rank": 22,
+          "first": "Erik",
+          "last": "Arvidsson",
+          "nat": "USA"
+        },
+        {
+          "rank": 23,
+          "first": "Luis",
+          "last": "Vogt",
+          "nat": "GER"
+        },
+        {
+          "rank": 24,
+          "first": "Stefan",
+          "last": "Babinsky",
+          "nat": "AUT"
+        },
+        {
+          "rank": 25,
+          "first": "Mattia",
+          "last": "Casse",
+          "nat": "ITA"
+        },
+        {
+          "rank": 26,
+          "first": "Simon",
+          "last": "Jocher",
+          "nat": "GER"
+        },
+        {
+          "rank": 27,
+          "first": "Alban",
+          "last": "Elezi Cannaferina",
+          "nat": "FRA"
+        },
+        {
+          "rank": 27,
+          "first": "Sandro",
+          "last": "Manser",
+          "nat": "SUI"
+        },
+        {
+          "rank": 29,
+          "first": "James",
+          "last": "Crawford",
+          "nat": "CAN"
+        },
+        {
+          "rank": 30,
+          "first": "Vincent",
+          "last": "Wieser",
+          "nat": "AUT"
         }
       ]
     }
