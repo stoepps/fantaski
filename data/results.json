@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T05:45:30Z",
+  "updated": "2026-12-11T22:19:15Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -2070,6 +2070,209 @@
           "first": "Giovanni",
           "last": "Franzoni",
           "nat": "ITA"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-w-abfahrt-beaver-creek",
+      "date": "2026-12-11",
+      "place": "Beaver Creek",
+      "disc": "Abfahrt",
+      "g": "w",
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131601",
+      "provisional": true,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Cornelia",
+          "last": "Hütter",
+          "nat": "AUT"
+        },
+        {
+          "rank": 2,
+          "first": "Allison",
+          "last": "Mollin",
+          "nat": "USA"
+        },
+        {
+          "rank": 3,
+          "first": "Ester",
+          "last": "Ledecka",
+          "nat": "CZE"
+        },
+        {
+          "rank": 4,
+          "first": "Sofia",
+          "last": "Goggia",
+          "nat": "ITA"
+        },
+        {
+          "rank": 5,
+          "first": "Ricarda",
+          "last": "Haaser",
+          "nat": "AUT"
+        },
+        {
+          "rank": 6,
+          "first": "Laura",
+          "last": "Pirovano",
+          "nat": "ITA"
+        },
+        {
+          "rank": 7,
+          "first": "Jacqueline",
+          "last": "Wiles",
+          "nat": "USA"
+        },
+        {
+          "rank": 8,
+          "first": "Marta",
+          "last": "Bassino",
+          "nat": "ITA"
+        },
+        {
+          "rank": 8,
+          "first": "Isabella",
+          "last": "Wright",
+          "nat": "USA"
+        },
+        {
+          "rank": 10,
+          "first": "Kira",
+          "last": "Weidle-Winkelmann",
+          "nat": "GER"
+        },
+        {
+          "rank": 10,
+          "first": "Ariane",
+          "last": "Raedler",
+          "nat": "AUT"
+        },
+        {
+          "rank": 12,
+          "first": "Nina",
+          "last": "Ortlieb",
+          "nat": "AUT"
+        },
+        {
+          "rank": 13,
+          "first": "Corinne",
+          "last": "Suter",
+          "nat": "SUI"
+        },
+        {
+          "rank": 14,
+          "first": "Lauren",
+          "last": "Macuga",
+          "nat": "USA"
+        },
+        {
+          "rank": 15,
+          "first": "Romane",
+          "last": "Miradoli",
+          "nat": "FRA"
+        },
+        {
+          "rank": 16,
+          "first": "Elena",
+          "last": "Curtoni",
+          "nat": "ITA"
+        },
+        {
+          "rank": 17,
+          "first": "Emma",
+          "last": "Aicher",
+          "nat": "GER"
+        },
+        {
+          "rank": 18,
+          "first": "Alice",
+          "last": "Robinson",
+          "nat": "NZL"
+        },
+        {
+          "rank": 19,
+          "first": "Teresa",
+          "last": "Runggaldier",
+          "nat": "ITA"
+        },
+        {
+          "rank": 20,
+          "first": "Kajsa Vickhoff",
+          "last": "Lie",
+          "nat": "NOR"
+        },
+        {
+          "rank": 20,
+          "first": "Nicol",
+          "last": "Delago",
+          "nat": "ITA"
+        },
+        {
+          "rank": 22,
+          "first": "Jasmine",
+          "last": "Flury",
+          "nat": "SUI"
+        },
+        {
+          "rank": 22,
+          "first": "Breezy",
+          "last": "Johnson",
+          "nat": "USA"
+        },
+        {
+          "rank": 24,
+          "first": "Stefanie",
+          "last": "Grob",
+          "nat": "SUI"
+        },
+        {
+          "rank": 25,
+          "first": "Marte",
+          "last": "Monsen",
+          "nat": "NOR"
+        },
+        {
+          "rank": 26,
+          "first": "Priska",
+          "last": "Ming-Nufer",
+          "nat": "SUI"
+        },
+        {
+          "rank": 26,
+          "first": "Nadine",
+          "last": "Fest",
+          "nat": "AUT"
+        },
+        {
+          "rank": 28,
+          "first": "Jasmina",
+          "last": "Suter",
+          "nat": "SUI"
+        },
+        {
+          "rank": 29,
+          "first": "Delia",
+          "last": "Durrer",
+          "nat": "SUI"
+        },
+        {
+          "rank": 30,
+          "first": "Lisa",
+          "last": "Grill",
+          "nat": "AUT"
+        },
+        {
+          "rank": 30,
+          "first": "Nadia",
+          "last": "Delago",
+          "nat": "ITA"
+        },
+        {
+          "rank": 30,
+          "first": "Janine",
+          "last": "Schmitt",
+          "nat": "SUI"
         }
       ]
     }
