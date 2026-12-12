@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:20:21Z",
+  "updated": "2026-12-12T17:24:31Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -2282,8 +2282,8 @@
       "place": "Val d'Isère",
       "disc": "Riesenslalom",
       "g": "m",
-      "source": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co792/val-disere/ma12539466/ergebnisse",
-      "provisional": true,
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131706",
+      "provisional": false,
       "results": [
         {
           "rank": 1,
