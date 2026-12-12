@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T13:20:33Z",
+  "updated": "2026-12-12T15:20:21Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -2273,6 +2273,191 @@
           "first": "Janine",
           "last": "Schmitt",
           "nat": "SUI"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-m-riesenslalom-val-d-isere",
+      "date": "2026-12-12",
+      "place": "Val d'Isère",
+      "disc": "Riesenslalom",
+      "g": "m",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co792/val-disere/ma12539466/ergebnisse",
+      "provisional": true,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Lucas",
+          "last": "Pinheiro Braathen",
+          "nat": "BRA"
+        },
+        {
+          "rank": 2,
+          "first": "Loic",
+          "last": "Meillard",
+          "nat": "SUI"
+        },
+        {
+          "rank": 3,
+          "first": "River",
+          "last": "Radamus",
+          "nat": "USA"
+        },
+        {
+          "rank": 4,
+          "first": "Stefan",
+          "last": "Brennsteiner",
+          "nat": "AUT"
+        },
+        {
+          "rank": 5,
+          "first": "Raphael",
+          "last": "Haaser",
+          "nat": "AUT"
+        },
+        {
+          "rank": 6,
+          "first": "Marco",
+          "last": "Odermatt",
+          "nat": "SUI"
+        },
+        {
+          "rank": 7,
+          "first": "Leo",
+          "last": "Anguenot",
+          "nat": "FRA"
+        },
+        {
+          "rank": 8,
+          "first": "Sam",
+          "last": "Maes",
+          "nat": "BEL"
+        },
+        {
+          "rank": 9,
+          "first": "Marco",
+          "last": "Schwarz",
+          "nat": "AUT"
+        },
+        {
+          "rank": 10,
+          "first": "Alex",
+          "last": "Vinatzer",
+          "nat": "ITA"
+        },
+        {
+          "rank": 11,
+          "first": "Atle Lie",
+          "last": "McGrath",
+          "nat": "NOR"
+        },
+        {
+          "rank": 12,
+          "first": "Anton",
+          "last": "Grammel",
+          "nat": "GER"
+        },
+        {
+          "rank": 13,
+          "first": "William",
+          "last": "Hansson",
+          "nat": "SWE"
+        },
+        {
+          "rank": 14,
+          "first": "Fabian",
+          "last": "Gratz",
+          "nat": "GER"
+        },
+        {
+          "rank": 15,
+          "first": "Flavio",
+          "last": "Vitale",
+          "nat": "FRA"
+        },
+        {
+          "rank": 16,
+          "first": "Lukas",
+          "last": "Feurstein",
+          "nat": "AUT"
+        },
+        {
+          "rank": 17,
+          "first": "Loevan",
+          "last": "Parand",
+          "nat": "FRA"
+        },
+        {
+          "rank": 18,
+          "first": "Alexander",
+          "last": "Schmid",
+          "nat": "GER"
+        },
+        {
+          "rank": 19,
+          "first": "Jonas",
+          "last": "Stockinger",
+          "nat": "GER"
+        },
+        {
+          "rank": 20,
+          "first": "Thibaut",
+          "last": "Favrot",
+          "nat": "FRA"
+        },
+        {
+          "rank": 21,
+          "first": "Filip",
+          "last": "Zubcic",
+          "nat": "CRO"
+        },
+        {
+          "rank": 22,
+          "first": "Thomas",
+          "last": "Tumler",
+          "nat": "SUI"
+        },
+        {
+          "rank": 23,
+          "first": "Luca",
+          "last": "Aerni",
+          "nat": "SUI"
+        },
+        {
+          "rank": 24,
+          "first": "Henrik",
+          "last": "Kristoffersen",
+          "nat": "NOR"
+        },
+        {
+          "rank": 25,
+          "first": "Freddy",
+          "last": "Carrick-Smith",
+          "nat": "GBR"
+        },
+        {
+          "rank": 26,
+          "first": "Zan",
+          "last": "Kranjec",
+          "nat": "SLO"
+        },
+        {
+          "rank": 27,
+          "first": "Simon",
+          "last": "Talacci",
+          "nat": "ITA"
+        },
+        {
+          "rank": 28,
+          "first": "Ryder",
+          "last": "Sarchett",
+          "nat": "USA"
+        },
+        {
+          "rank": 29,
+          "first": "Alban",
+          "last": "Elezi Cannaferina",
+          "nat": "FRA"
         }
       ]
     }
