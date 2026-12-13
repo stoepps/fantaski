@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:29:38Z",
+  "updated": "2026-12-13T15:18:30Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -2649,6 +2649,161 @@
           "first": "Teresa",
           "last": "Runggaldier",
           "nat": "ITA"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-m-slalom-val-d-isere",
+      "date": "2026-12-13",
+      "place": "Val d'Isère",
+      "disc": "Slalom",
+      "g": "m",
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131707",
+      "provisional": false,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Lucas",
+          "last": "Pinheiro Braathen",
+          "nat": "BRA"
+        },
+        {
+          "rank": 2,
+          "first": "Antoine",
+          "last": "Azzolin",
+          "nat": "FRA"
+        },
+        {
+          "rank": 3,
+          "first": "Victor",
+          "last": "Muffat-Jeandet",
+          "nat": "FRA"
+        },
+        {
+          "rank": 4,
+          "first": "Eduard",
+          "last": "Hallberg",
+          "nat": "FIN"
+        },
+        {
+          "rank": 5,
+          "first": "Atle Lie",
+          "last": "McGrath",
+          "nat": "NOR"
+        },
+        {
+          "rank": 6,
+          "first": "Armand",
+          "last": "Marchant",
+          "nat": "BEL"
+        },
+        {
+          "rank": 7,
+          "first": "Henrik",
+          "last": "Kristoffersen",
+          "nat": "NOR"
+        },
+        {
+          "rank": 8,
+          "first": "Johannes",
+          "last": "Strolz",
+          "nat": "AUT"
+        },
+        {
+          "rank": 9,
+          "first": "Fabian",
+          "last": "Ax Swartz",
+          "nat": "SWE"
+        },
+        {
+          "rank": 10,
+          "first": "Laurie",
+          "last": "Taylor",
+          "nat": "GBR"
+        },
+        {
+          "rank": 11,
+          "first": "Joshua",
+          "last": "Sturm",
+          "nat": "AUT"
+        },
+        {
+          "rank": 12,
+          "first": "Michael",
+          "last": "Matt",
+          "nat": "AUT"
+        },
+        {
+          "rank": 13,
+          "first": "Auguste",
+          "last": "Aulnette",
+          "nat": "FRA"
+        },
+        {
+          "rank": 13,
+          "first": "Daniel",
+          "last": "Yule",
+          "nat": "SUI"
+        },
+        {
+          "rank": 15,
+          "first": "Tobias",
+          "last": "Kastlunger",
+          "nat": "ITA"
+        },
+        {
+          "rank": 16,
+          "first": "Steven",
+          "last": "Amiez",
+          "nat": "FRA"
+        },
+        {
+          "rank": 17,
+          "first": "Alex",
+          "last": "Vinatzer",
+          "nat": "ITA"
+        },
+        {
+          "rank": 18,
+          "first": "Fabio",
+          "last": "Gstrein",
+          "nat": "AUT"
+        },
+        {
+          "rank": 19,
+          "first": "Tommaso",
+          "last": "Saccardi",
+          "nat": "ITA"
+        },
+        {
+          "rank": 20,
+          "first": "Nickco",
+          "last": "Palamaras",
+          "nat": "GER"
+        },
+        {
+          "rank": 21,
+          "first": "Linus",
+          "last": "Strasser",
+          "nat": "GER"
+        },
+        {
+          "rank": 22,
+          "first": "Oscar Andreas",
+          "last": "Sandvik",
+          "nat": "NOR"
+        },
+        {
+          "rank": 23,
+          "first": "Jett",
+          "last": "Seymour",
+          "nat": "USA"
+        },
+        {
+          "rank": 24,
+          "first": "Jesper",
+          "last": "Pohjolainen",
+          "nat": "FIN"
         }
       ]
     }
