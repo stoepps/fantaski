@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:24:09Z",
+  "updated": "2026-12-18T13:22:03Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -2995,6 +2995,161 @@
           "first": "Priska",
           "last": "Ming-Nufer",
           "nat": "SUI"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-w-super-g-st-moritz",
+      "date": "2026-12-18",
+      "place": "St. Moritz",
+      "disc": "Super-G",
+      "g": "w",
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131604",
+      "provisional": false,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Lauren",
+          "last": "Macuga",
+          "nat": "USA"
+        },
+        {
+          "rank": 2,
+          "first": "Cornelia",
+          "last": "Hütter",
+          "nat": "AUT"
+        },
+        {
+          "rank": 3,
+          "first": "Sofia",
+          "last": "Goggia",
+          "nat": "ITA"
+        },
+        {
+          "rank": 4,
+          "first": "Laura",
+          "last": "Pirovano",
+          "nat": "ITA"
+        },
+        {
+          "rank": 5,
+          "first": "Alice",
+          "last": "Robinson",
+          "nat": "NZL"
+        },
+        {
+          "rank": 6,
+          "first": "Corinne",
+          "last": "Suter",
+          "nat": "SUI"
+        },
+        {
+          "rank": 7,
+          "first": "Ricarda",
+          "last": "Haaser",
+          "nat": "AUT"
+        },
+        {
+          "rank": 7,
+          "first": "Marta",
+          "last": "Bassino",
+          "nat": "ITA"
+        },
+        {
+          "rank": 9,
+          "first": "Mikaela",
+          "last": "Shiffrin",
+          "nat": "USA"
+        },
+        {
+          "rank": 10,
+          "first": "Roberta",
+          "last": "Melesi",
+          "nat": "ITA"
+        },
+        {
+          "rank": 11,
+          "first": "Elena",
+          "last": "Curtoni",
+          "nat": "ITA"
+        },
+        {
+          "rank": 11,
+          "first": "Breezy",
+          "last": "Johnson",
+          "nat": "USA"
+        },
+        {
+          "rank": 13,
+          "first": "Jacqueline",
+          "last": "Wiles",
+          "nat": "USA"
+        },
+        {
+          "rank": 14,
+          "first": "Stefanie",
+          "last": "Grob",
+          "nat": "SUI"
+        },
+        {
+          "rank": 15,
+          "first": "Keely",
+          "last": "Cashman",
+          "nat": "USA"
+        },
+        {
+          "rank": 16,
+          "first": "Stephanie",
+          "last": "Brunner",
+          "nat": "AUT"
+        },
+        {
+          "rank": 17,
+          "first": "Asja",
+          "last": "Zenere",
+          "nat": "ITA"
+        },
+        {
+          "rank": 18,
+          "first": "Nadine",
+          "last": "Fest",
+          "nat": "AUT"
+        },
+        {
+          "rank": 19,
+          "first": "Magdalena",
+          "last": "Egger",
+          "nat": "AUT"
+        },
+        {
+          "rank": 20,
+          "first": "Jasmina",
+          "last": "Suter",
+          "nat": "SUI"
+        },
+        {
+          "rank": 21,
+          "first": "Ester",
+          "last": "Ledecka",
+          "nat": "CZE"
+        },
+        {
+          "rank": 22,
+          "first": "Kajsa Vickhoff",
+          "last": "Lie",
+          "nat": "NOR"
+        },
+        {
+          "rank": 23,
+          "first": "AJ",
+          "last": "Hurt",
+          "nat": "USA"
+        },
+        {
+          "rank": 24,
+          "first": "Kira",
+          "last": "Weidle-Winkelmann",
+          "nat": "GER"
         }
       ]
     }
