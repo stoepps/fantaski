@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:22:03Z",
+  "updated": "2026-12-18T17:13:19Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -3150,6 +3150,197 @@
           "first": "Kira",
           "last": "Weidle-Winkelmann",
           "nat": "GER"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-m-abfahrt-groden",
+      "date": "2026-12-17",
+      "place": "Gröden",
+      "disc": "Abfahrt",
+      "g": "m",
+      "source": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/27188b0c-b2fb-4a5e-8924-91bd6c518301.pdf",
+      "provisional": true,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Dominik",
+          "last": "Paris",
+          "nat": "ITA"
+        },
+        {
+          "rank": 2,
+          "first": "Marco",
+          "last": "Odermatt",
+          "nat": "SUI"
+        },
+        {
+          "rank": 3,
+          "first": "Mattia",
+          "last": "Casse",
+          "nat": "ITA"
+        },
+        {
+          "rank": 4,
+          "first": "Vincent",
+          "last": "Kriechmayr",
+          "nat": "AUT"
+        },
+        {
+          "rank": 5,
+          "first": "Franjo",
+          "last": "von Allmen",
+          "nat": "SUI"
+        },
+        {
+          "rank": 6,
+          "first": "Daniel",
+          "last": "Hemetsberger",
+          "nat": "AUT"
+        },
+        {
+          "rank": 7,
+          "first": "Florian",
+          "last": "Schieder",
+          "nat": "ITA"
+        },
+        {
+          "rank": 8,
+          "first": "Alexis",
+          "last": "Monney",
+          "nat": "SUI"
+        },
+        {
+          "rank": 9,
+          "first": "Ryan",
+          "last": "Cochran-Siegle",
+          "nat": "USA"
+        },
+        {
+          "rank": 10,
+          "first": "Maxence",
+          "last": "Muzaton",
+          "nat": "FRA"
+        },
+        {
+          "rank": 11,
+          "first": "Sandro",
+          "last": "Manser",
+          "nat": "SUI"
+        },
+        {
+          "rank": 12,
+          "first": "Fredrik",
+          "last": "Moeller",
+          "nat": "NOR"
+        },
+        {
+          "rank": 13,
+          "first": "Cameron",
+          "last": "Alexander",
+          "nat": "CAN"
+        },
+        {
+          "rank": 14,
+          "first": "Nils",
+          "last": "Alphand",
+          "nat": "FRA"
+        },
+        {
+          "rank": 15,
+          "first": "Stefan",
+          "last": "Eichberger",
+          "nat": "AUT"
+        },
+        {
+          "rank": 15,
+          "first": "Nils",
+          "last": "Allegre",
+          "nat": "FRA"
+        },
+        {
+          "rank": 17,
+          "first": "Marco",
+          "last": "Abbruzzese",
+          "nat": "ITA"
+        },
+        {
+          "rank": 18,
+          "first": "Benjamin Jacques",
+          "last": "Alliod",
+          "nat": "ITA"
+        },
+        {
+          "rank": 19,
+          "first": "Miha",
+          "last": "Hrobat",
+          "nat": "SLO"
+        },
+        {
+          "rank": 20,
+          "first": "Luis",
+          "last": "Vogt",
+          "nat": "GER"
+        },
+        {
+          "rank": 21,
+          "first": "Simon",
+          "last": "Jocher",
+          "nat": "GER"
+        },
+        {
+          "rank": 22,
+          "first": "Cyprien",
+          "last": "Sarrazin",
+          "nat": "FRA"
+        },
+        {
+          "rank": 23,
+          "first": "Vincent",
+          "last": "Wieser",
+          "nat": "AUT"
+        },
+        {
+          "rank": 23,
+          "first": "Lars",
+          "last": "Roesti",
+          "nat": "SUI"
+        },
+        {
+          "rank": 23,
+          "first": "Stefan",
+          "last": "Rogentin",
+          "nat": "SUI"
+        },
+        {
+          "rank": 26,
+          "first": "James",
+          "last": "Crawford",
+          "nat": "CAN"
+        },
+        {
+          "rank": 27,
+          "first": "Blaise",
+          "last": "Giezendanner",
+          "nat": "FRA"
+        },
+        {
+          "rank": 28,
+          "first": "Felix",
+          "last": "Roesle",
+          "nat": "GER"
+        },
+        {
+          "rank": 29,
+          "first": "Marco",
+          "last": "Schwarz",
+          "nat": "AUT"
+        },
+        {
+          "rank": 30,
+          "first": "Juhan",
+          "last": "Luik",
+          "nat": "EST"
         }
       ]
     }
