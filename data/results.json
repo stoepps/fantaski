@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:13:19Z",
+  "updated": "2026-12-18T19:27:28Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -3159,8 +3159,8 @@
       "place": "Gröden",
       "disc": "Abfahrt",
       "g": "m",
-      "source": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/27188b0c-b2fb-4a5e-8924-91bd6c518301.pdf",
-      "provisional": true,
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=135921",
+      "provisional": false,
       "results": [
         {
           "rank": 1,
