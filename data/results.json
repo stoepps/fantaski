@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:21:52Z",
+  "updated": "2026-12-20T21:00:55Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -2669,138 +2669,132 @@
         },
         {
           "rank": 2,
-          "first": "Antoine",
-          "last": "Azzolin",
-          "nat": "FRA"
-        },
-        {
-          "rank": 3,
           "first": "Victor",
           "last": "Muffat-Jeandet",
           "nat": "FRA"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "first": "Eduard",
           "last": "Hallberg",
           "nat": "FIN"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "first": "Atle Lie",
           "last": "McGrath",
           "nat": "NOR"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "first": "Armand",
           "last": "Marchant",
           "nat": "BEL"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "first": "Henrik",
           "last": "Kristoffersen",
           "nat": "NOR"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "first": "Johannes",
           "last": "Strolz",
           "nat": "AUT"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "first": "Fabian",
           "last": "Ax Swartz",
           "nat": "SWE"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "first": "Laurie",
           "last": "Taylor",
           "nat": "GBR"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "first": "Joshua",
           "last": "Sturm",
           "nat": "AUT"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "first": "Michael",
           "last": "Matt",
           "nat": "AUT"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "first": "Auguste",
           "last": "Aulnette",
           "nat": "FRA"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "first": "Daniel",
           "last": "Yule",
           "nat": "SUI"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "first": "Tobias",
           "last": "Kastlunger",
           "nat": "ITA"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "first": "Steven",
           "last": "Amiez",
           "nat": "FRA"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "first": "Alex",
           "last": "Vinatzer",
           "nat": "ITA"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "first": "Fabio",
           "last": "Gstrein",
           "nat": "AUT"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "first": "Tommaso",
           "last": "Saccardi",
           "nat": "ITA"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "first": "Nickco",
           "last": "Palamaras",
           "nat": "GER"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "first": "Linus",
           "last": "Strasser",
           "nat": "GER"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "first": "Oscar Andreas",
           "last": "Sandvik",
           "nat": "NOR"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "first": "Jett",
           "last": "Seymour",
           "nat": "USA"
         },
         {
-          "rank": 24,
+          "rank": 23,
           "first": "Jesper",
           "last": "Pohjolainen",
           "nat": "FIN"
