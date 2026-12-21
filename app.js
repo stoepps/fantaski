@@ -24,10 +24,15 @@ function zParts(d) {
 }
 function nextTransferRun() {
   const now = Date.now();
+  const ov = (S.tt || []).map(t => ({ w: String(t.week).slice(0, 10), t: new Date(t.run_at).getTime() }));
   for (let h = 0; h < 8 * 24 + 2; h++) {
     const d = new Date(Math.ceil(now / 3600e3) * 3600e3 + h * 3600e3);
     const p = zParts(d);
-    if (p.weekday === 'Mon' && +p.hour === 12) return d;
+    if (p.weekday === 'Mon' && +p.hour === 12) {
+      const o = ov.find(x => x.w === `${p.year}-${p.month}-${p.day}`);
+      if (o && o.t > now) return new Date(o.t);
+      if (!o) return d;
+    }
   }
   return null;
 }
@@ -67,6 +72,7 @@ async function load() {
     S.set = set[0] || {}; S.players = players; S.A = {}; ath.forEach(a => S.A[a.id] = a);
     races.forEach(r => r.date = String(r.date).slice(0, 10)); if (S.set.season_start) S.set.season_start = String(S.set.season_start).slice(0, 10);
     S.races = races; S.results = results; S.own = own; S.prp = prp; S.owned = owned; S.standings = standings; S.picks = picks; S.transfers = transfers;
+    try { S.tt = await api('v_transfer_times?select=*'); } catch (e) { S.tt = []; }
     if (S.token) {
       S.me = await rpc('me', { p_token: S.token });
       if (!S.me) { store('sf_token', null); S.token = null; }
@@ -308,15 +314,15 @@ function vTimeline() {
   const rows = [['Anmeldeschluss', S.set.reg_deadline], ['Auslosung Reihenfolge', S.set.order_draw_at], ['Draft (automatisch)', S.set.draft_at]];
   return `<section class="card"><h3>Ablauf</h3><div class="list">${rows.map(([l, t]) => `<div class="item"><div class="grow">${l}</div><span class="d" style="font-weight:700">${fmtDT(t)}</span></div>`).join('')}
     <div class="item"><div class="grow">Erstes zählendes Rennen</div><span class="d" style="font-weight:700">${fmtD(S.set.season_start)}</span></div>
-    <div class="item"><div class="grow">Transfers</div><span class="d" style="font-weight:700">jeden Mo, 12:00</span></div></div></section>`;
+    <div class="item"><div class="grow">Transfers</div><span class="d" style="font-weight:700">jeden Mo, 12:00*</span></div></div></section>`;
 }
 function vRulesCard() {
   return `<details class="card"><summary><div class="between"><h3>Regeln</h3><span class="tiny muted">anzeigen</span></div></summary>
   <div class="small" style="color:var(--soft)">
   <p><b>Kader:</b> Jeder hat immer genau 5 Männer und 5 Frauen. Ein Athlet gehört höchstens einem Mitspieler.</p>
   <p><b>Draft:</b> Die Reihenfolge wird ausgelost. Zuerst werden 5 Runden Männer gezogen, dann 5 Runden Frauen, jeweils als Snake (die Reihenfolge dreht jede Runde). Bei den Frauen gilt die Reihenfolge umgekehrt: Wer bei den Männern zuerst wählt, ist bei den Frauen zuletzt dran. Gewählt wird automatisch nach deiner Wunschliste. Ist sie leer oder sind alle weg, nimmt das System den besten freien Athleten nach den Punkten der letzten Saison.</p>
-  <p><b>Punkte:</b> Weltcup-Skala, 100 Punkte für Rang 1 bis 1 Punkt für Rang 30. Alle 10 Athleten zählen. Die Punkte gehen an den, dem der Athlet am Renntag gehört. Es zählen Weltcuprennen ab ${fmtD(S.set.season_start)}, Sölden zählt nicht. Die WM zählt nicht.</p>
-  <p><b>Transfers:</b> Jeden Montag um 12:00 automatisch, höchstens ${S.set.max_transfers || 2} pro Mitspieler. Der Tabellenletzte kommt zuerst zum Zug. Du gibst immer einen Mann für einen Mann bzw. eine Frau für eine Frau ab.</p></div></details>`;
+  <p><b>Punkte:</b> Weltcup-Skala, 100 Punkte für Rang 1 bis 1 Punkt für Rang 30. Alle 10 Athleten zählen. Die Punkte gehen an den, dem der Athlet am Ende des Renntags gehört. Es zählen Weltcuprennen ab ${fmtD(S.set.season_start)}, Sölden zählt nicht. Die WM zählt nicht.</p>
+  <p><b>Transfers:</b> Jeden Montag um 12:00 automatisch (Ausnahme: Startet am Montag ein Rennen vor 12:00, laufen die Transfers vor dem ersten Start, z.B. 28.12. um 09:30), höchstens ${S.set.max_transfers || 2} pro Mitspieler. Der Tabellenletzte kommt zuerst zum Zug. Du gibst immer einen Mann für einen Mann bzw. eine Frau für eine Frau ab.</p></div></details>`;
 }
 
 /* ----- Draft ----- */
