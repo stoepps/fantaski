@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:24:03Z",
+  "updated": "2026-12-23T13:27:10Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -3709,7 +3709,7 @@
       "disc": "Slalom",
       "g": "w",
       "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131607",
-      "provisional": true,
+      "provisional": false,
       "results": [
         {
           "rank": 1,
