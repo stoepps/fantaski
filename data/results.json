@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:25:20Z",
+  "updated": "2026-12-23T07:24:03Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -3699,6 +3699,173 @@
           "first": "Linus",
           "last": "Strasser",
           "nat": "GER"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-w-slalom-courchevel",
+      "date": "2026-12-22",
+      "place": "Courchevel",
+      "disc": "Slalom",
+      "g": "w",
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131607",
+      "provisional": true,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Lara",
+          "last": "Colturi",
+          "nat": "ALB"
+        },
+        {
+          "rank": 2,
+          "first": "Camille",
+          "last": "Rast",
+          "nat": "SUI"
+        },
+        {
+          "rank": 3,
+          "first": "Katharina",
+          "last": "Truppe",
+          "nat": "AUT"
+        },
+        {
+          "rank": 4,
+          "first": "Emma",
+          "last": "Aicher",
+          "nat": "GER"
+        },
+        {
+          "rank": 5,
+          "first": "Anna",
+          "last": "Swenn Larsson",
+          "nat": "SWE"
+        },
+        {
+          "rank": 6,
+          "first": "Zrinka",
+          "last": "Ljutic",
+          "nat": "CRO"
+        },
+        {
+          "rank": 7,
+          "first": "Marion",
+          "last": "Chevrier",
+          "nat": "FRA"
+        },
+        {
+          "rank": 8,
+          "first": "Lena",
+          "last": "Dürr",
+          "nat": "GER"
+        },
+        {
+          "rank": 9,
+          "first": "Dzenifera",
+          "last": "Germane",
+          "nat": "LAT"
+        },
+        {
+          "rank": 9,
+          "first": "Paula",
+          "last": "Moltzan",
+          "nat": "USA"
+        },
+        {
+          "rank": 11,
+          "first": "Lara",
+          "last": "Della Mea",
+          "nat": "ITA"
+        },
+        {
+          "rank": 12,
+          "first": "Selina",
+          "last": "Egloff",
+          "nat": "SUI"
+        },
+        {
+          "rank": 12,
+          "first": "Anna",
+          "last": "Trocker",
+          "nat": "ITA"
+        },
+        {
+          "rank": 14,
+          "first": "Caitlin",
+          "last": "McFarlane",
+          "nat": "FRA"
+        },
+        {
+          "rank": 15,
+          "first": "Marta",
+          "last": "Rossetti",
+          "nat": "ITA"
+        },
+        {
+          "rank": 16,
+          "first": "Wendy",
+          "last": "Holdener",
+          "nat": "SUI"
+        },
+        {
+          "rank": 17,
+          "first": "Petra",
+          "last": "Vlhova",
+          "nat": "SVK"
+        },
+        {
+          "rank": 18,
+          "first": "Alice",
+          "last": "Pazzaglia",
+          "nat": "ITA"
+        },
+        {
+          "rank": 19,
+          "first": "Emilia",
+          "last": "Mondinelli",
+          "nat": "ITA"
+        },
+        {
+          "rank": 20,
+          "first": "Andreja",
+          "last": "Slokar",
+          "nat": "SLO"
+        },
+        {
+          "rank": 21,
+          "first": "Marie",
+          "last": "Lamure",
+          "nat": "FRA"
+        },
+        {
+          "rank": 22,
+          "first": "Katharina",
+          "last": "Huber",
+          "nat": "AUT"
+        },
+        {
+          "rank": 23,
+          "first": "Madison",
+          "last": "Hoffman",
+          "nat": "AUS"
+        },
+        {
+          "rank": 24,
+          "first": "Eliane",
+          "last": "Christen",
+          "nat": "SUI"
+        },
+        {
+          "rank": 25,
+          "first": "Laurence",
+          "last": "St-Germain",
+          "nat": "CAN"
+        },
+        {
+          "rank": 26,
+          "first": "Natalie",
+          "last": "Falch",
+          "nat": "AUT"
         }
       ]
     }
