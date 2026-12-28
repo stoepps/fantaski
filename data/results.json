@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:21:43Z",
+  "updated": "2026-12-28T17:23:09Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -4021,6 +4021,376 @@
           "first": "Steven",
           "last": "Amiez",
           "nat": "FRA"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-w-riesenslalom-gosau",
+      "date": "2026-12-28",
+      "place": "Gosau",
+      "disc": "Riesenslalom",
+      "g": "w",
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131608",
+      "provisional": false,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Zrinka",
+          "last": "Ljutic",
+          "nat": "CRO"
+        },
+        {
+          "rank": 2,
+          "first": "Alice",
+          "last": "Robinson",
+          "nat": "NZL"
+        },
+        {
+          "rank": 3,
+          "first": "Vanessa",
+          "last": "Kasper",
+          "nat": "SUI"
+        },
+        {
+          "rank": 4,
+          "first": "Anna",
+          "last": "Trocker",
+          "nat": "ITA"
+        },
+        {
+          "rank": 5,
+          "first": "Camille",
+          "last": "Rast",
+          "nat": "SUI"
+        },
+        {
+          "rank": 6,
+          "first": "Franziska",
+          "last": "Gritsch",
+          "nat": "AUT"
+        },
+        {
+          "rank": 7,
+          "first": "Britt",
+          "last": "Richardson",
+          "nat": "CAN"
+        },
+        {
+          "rank": 8,
+          "first": "Mina",
+          "last": "Fürst Holtmann",
+          "nat": "NOR"
+        },
+        {
+          "rank": 8,
+          "first": "Julia",
+          "last": "Scheib",
+          "nat": "AUT"
+        },
+        {
+          "rank": 10,
+          "first": "Thea Louise",
+          "last": "Stjernesund",
+          "nat": "NOR"
+        },
+        {
+          "rank": 11,
+          "first": "Nina",
+          "last": "O'Brien",
+          "nat": "USA"
+        },
+        {
+          "rank": 12,
+          "first": "Lara",
+          "last": "Della Mea",
+          "nat": "ITA"
+        },
+        {
+          "rank": 13,
+          "first": "Lara",
+          "last": "Colturi",
+          "nat": "ALB"
+        },
+        {
+          "rank": 14,
+          "first": "Marta",
+          "last": "Bassino",
+          "nat": "ITA"
+        },
+        {
+          "rank": 14,
+          "first": "Lena",
+          "last": "Dürr",
+          "nat": "GER"
+        },
+        {
+          "rank": 16,
+          "first": "Sofia",
+          "last": "Goggia",
+          "nat": "ITA"
+        },
+        {
+          "rank": 17,
+          "first": "Sophie",
+          "last": "Nyberg",
+          "nat": "SWE"
+        },
+        {
+          "rank": 17,
+          "first": "Wendy",
+          "last": "Holdener",
+          "nat": "SUI"
+        },
+        {
+          "rank": 19,
+          "first": "Sue",
+          "last": "Piller",
+          "nat": "SUI"
+        },
+        {
+          "rank": 20,
+          "first": "Neja",
+          "last": "Dvornik",
+          "nat": "SLO"
+        },
+        {
+          "rank": 21,
+          "first": "Hilma",
+          "last": "Lövblom",
+          "nat": "SWE"
+        },
+        {
+          "rank": 22,
+          "first": "Jana",
+          "last": "Fritz",
+          "nat": "GER"
+        },
+        {
+          "rank": 23,
+          "first": "Corinne",
+          "last": "Suter",
+          "nat": "SUI"
+        },
+        {
+          "rank": 24,
+          "first": "Francesca",
+          "last": "Baruzzi Farriol",
+          "nat": "ARG"
+        },
+        {
+          "rank": 25,
+          "first": "Maryna",
+          "last": "Gąsienica-Daniel",
+          "nat": "POL"
+        },
+        {
+          "rank": 26,
+          "first": "Madeleine",
+          "last": "Sylvester-Davik",
+          "nat": "NOR"
+        },
+        {
+          "rank": 27,
+          "first": "Petra",
+          "last": "Vlhova",
+          "nat": "SVK"
+        },
+        {
+          "rank": 28,
+          "first": "Paula",
+          "last": "Moltzan",
+          "nat": "USA"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-m-abfahrt-bormio",
+      "date": "2026-12-28",
+      "place": "Bormio",
+      "disc": "Abfahrt",
+      "g": "m",
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131838",
+      "provisional": false,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Marco",
+          "last": "Odermatt",
+          "nat": "SUI"
+        },
+        {
+          "rank": 2,
+          "first": "Cameron",
+          "last": "Alexander",
+          "nat": "CAN"
+        },
+        {
+          "rank": 3,
+          "first": "Alexis",
+          "last": "Monney",
+          "nat": "SUI"
+        },
+        {
+          "rank": 4,
+          "first": "Raphael",
+          "last": "Haaser",
+          "nat": "AUT"
+        },
+        {
+          "rank": 5,
+          "first": "Vincent",
+          "last": "Kriechmayr",
+          "nat": "AUT"
+        },
+        {
+          "rank": 6,
+          "first": "Miha",
+          "last": "Hrobat",
+          "nat": "SLO"
+        },
+        {
+          "rank": 7,
+          "first": "Mattia",
+          "last": "Casse",
+          "nat": "ITA"
+        },
+        {
+          "rank": 8,
+          "first": "Adrian",
+          "last": "Smiseth Sejersted",
+          "nat": "NOR"
+        },
+        {
+          "rank": 9,
+          "first": "Blaise",
+          "last": "Giezendanner",
+          "nat": "FRA"
+        },
+        {
+          "rank": 10,
+          "first": "Franjo",
+          "last": "von Allmen",
+          "nat": "SUI"
+        },
+        {
+          "rank": 11,
+          "first": "Simon",
+          "last": "Jocher",
+          "nat": "GER"
+        },
+        {
+          "rank": 12,
+          "first": "Stefan",
+          "last": "Eichberger",
+          "nat": "AUT"
+        },
+        {
+          "rank": 13,
+          "first": "Vincent",
+          "last": "Wieser",
+          "nat": "AUT"
+        },
+        {
+          "rank": 14,
+          "first": "Marco",
+          "last": "Schwarz",
+          "nat": "AUT"
+        },
+        {
+          "rank": 14,
+          "first": "Benjamin Jacques",
+          "last": "Alliod",
+          "nat": "ITA"
+        },
+        {
+          "rank": 16,
+          "first": "Giovanni",
+          "last": "Franzoni",
+          "nat": "ITA"
+        },
+        {
+          "rank": 17,
+          "first": "Ryan",
+          "last": "Cochran-Siegle",
+          "nat": "USA"
+        },
+        {
+          "rank": 18,
+          "first": "Martin",
+          "last": "Cater",
+          "nat": "SLO"
+        },
+        {
+          "rank": 19,
+          "first": "Stefan",
+          "last": "Babinsky",
+          "nat": "AUT"
+        },
+        {
+          "rank": 20,
+          "first": "Dominik",
+          "last": "Paris",
+          "nat": "ITA"
+        },
+        {
+          "rank": 21,
+          "first": "Nils",
+          "last": "Allegre",
+          "nat": "FRA"
+        },
+        {
+          "rank": 22,
+          "first": "Stefan",
+          "last": "Rogentin",
+          "nat": "SUI"
+        },
+        {
+          "rank": 23,
+          "first": "Fredrik",
+          "last": "Moeller",
+          "nat": "NOR"
+        },
+        {
+          "rank": 24,
+          "first": "Erik",
+          "last": "Arvidsson",
+          "nat": "USA"
+        },
+        {
+          "rank": 25,
+          "first": "Justin",
+          "last": "Murisier",
+          "nat": "SUI"
+        },
+        {
+          "rank": 26,
+          "first": "Marco",
+          "last": "Kohler",
+          "nat": "SUI"
+        },
+        {
+          "rank": 27,
+          "first": "Isaiah",
+          "last": "Nelson",
+          "nat": "USA"
+        },
+        {
+          "rank": 28,
+          "first": "Luis",
+          "last": "Vogt",
+          "nat": "GER"
+        },
+        {
+          "rank": 29,
+          "first": "Marco",
+          "last": "Abbruzzese",
+          "nat": "ITA"
+        },
+        {
+          "rank": 30,
+          "first": "Daniel",
+          "last": "Hemetsberger",
+          "nat": "AUT"
         }
       ]
     }
