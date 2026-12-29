@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:30:22Z",
+  "updated": "2026-12-29T15:26:47Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -4558,6 +4558,197 @@
           "first": "Cornelia",
           "last": "Öhlund",
           "nat": "SWE"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-m-super-g-bormio",
+      "date": "2026-12-29",
+      "place": "Bormio",
+      "disc": "Super-G",
+      "g": "m",
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131839",
+      "provisional": false,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Raphael",
+          "last": "Haaser",
+          "nat": "AUT"
+        },
+        {
+          "rank": 2,
+          "first": "Stefan",
+          "last": "Rogentin",
+          "nat": "SUI"
+        },
+        {
+          "rank": 3,
+          "first": "Lenz",
+          "last": "Haechler",
+          "nat": "SUI"
+        },
+        {
+          "rank": 3,
+          "first": "Marco",
+          "last": "Odermatt",
+          "nat": "SUI"
+        },
+        {
+          "rank": 5,
+          "first": "Jeffrey",
+          "last": "Read",
+          "nat": "CAN"
+        },
+        {
+          "rank": 6,
+          "first": "Alexis",
+          "last": "Monney",
+          "nat": "SUI"
+        },
+        {
+          "rank": 7,
+          "first": "Stefan",
+          "last": "Eichberger",
+          "nat": "AUT"
+        },
+        {
+          "rank": 8,
+          "first": "Giovanni",
+          "last": "Franzoni",
+          "nat": "ITA"
+        },
+        {
+          "rank": 9,
+          "first": "Fredrik",
+          "last": "Moeller",
+          "nat": "NOR"
+        },
+        {
+          "rank": 10,
+          "first": "Mattia",
+          "last": "Casse",
+          "nat": "ITA"
+        },
+        {
+          "rank": 11,
+          "first": "Stefan",
+          "last": "Babinsky",
+          "nat": "AUT"
+        },
+        {
+          "rank": 12,
+          "first": "Marco",
+          "last": "Schwarz",
+          "nat": "AUT"
+        },
+        {
+          "rank": 13,
+          "first": "Franjo",
+          "last": "von Allmen",
+          "nat": "SUI"
+        },
+        {
+          "rank": 14,
+          "first": "Blaise",
+          "last": "Giezendanner",
+          "nat": "FRA"
+        },
+        {
+          "rank": 15,
+          "first": "Kyle",
+          "last": "Negomir",
+          "nat": "USA"
+        },
+        {
+          "rank": 16,
+          "first": "James",
+          "last": "Crawford",
+          "nat": "CAN"
+        },
+        {
+          "rank": 17,
+          "first": "Matthieu",
+          "last": "Bailet",
+          "nat": "FRA"
+        },
+        {
+          "rank": 18,
+          "first": "Brodie",
+          "last": "Seger",
+          "nat": "CAN"
+        },
+        {
+          "rank": 19,
+          "first": "Adrien",
+          "last": "Fresquet",
+          "nat": "FRA"
+        },
+        {
+          "rank": 20,
+          "first": "Vincent",
+          "last": "Wieser",
+          "nat": "AUT"
+        },
+        {
+          "rank": 21,
+          "first": "Simon",
+          "last": "Jocher",
+          "nat": "GER"
+        },
+        {
+          "rank": 22,
+          "first": "Ryan",
+          "last": "Cochran-Siegle",
+          "nat": "USA"
+        },
+        {
+          "rank": 23,
+          "first": "Manuel",
+          "last": "Traninger",
+          "nat": "AUT"
+        },
+        {
+          "rank": 24,
+          "first": "Adrian Smiseth",
+          "last": "Sejersted",
+          "nat": "NOR"
+        },
+        {
+          "rank": 25,
+          "first": "Nils",
+          "last": "Allegre",
+          "nat": "FRA"
+        },
+        {
+          "rank": 26,
+          "first": "Felix",
+          "last": "Monsen",
+          "nat": "SWE"
+        },
+        {
+          "rank": 27,
+          "first": "Cameron",
+          "last": "Alexander",
+          "nat": "CAN"
+        },
+        {
+          "rank": 28,
+          "first": "Arnaud",
+          "last": "Boisset",
+          "nat": "SUI"
+        },
+        {
+          "rank": 29,
+          "first": "Marco",
+          "last": "Kohler",
+          "nat": "SUI"
+        },
+        {
+          "rank": 30,
+          "first": "Raphael",
+          "last": "Lessard",
+          "nat": "CAN"
         }
       ]
     }
