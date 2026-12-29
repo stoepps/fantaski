@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:26:47Z",
+  "updated": "2026-12-29T17:21:38Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -4400,8 +4400,8 @@
       "place": "Gosau",
       "disc": "Slalom",
       "g": "w",
-      "source": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co21348/dachstein-west---gosau/ma12539508/ergebnisse",
-      "provisional": true,
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131609",
+      "provisional": false,
       "results": [
         {
           "rank": 1,
