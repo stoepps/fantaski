@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:23:09Z",
+  "updated": "2026-12-29T13:30:22Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -4391,6 +4391,173 @@
           "first": "Daniel",
           "last": "Hemetsberger",
           "nat": "AUT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-w-slalom-gosau",
+      "date": "2026-12-29",
+      "place": "Gosau",
+      "disc": "Slalom",
+      "g": "w",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co21348/dachstein-west---gosau/ma12539508/ergebnisse",
+      "provisional": true,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Mikaela",
+          "last": "Shiffrin",
+          "nat": "USA"
+        },
+        {
+          "rank": 2,
+          "first": "Paula",
+          "last": "Moltzan",
+          "nat": "USA"
+        },
+        {
+          "rank": 3,
+          "first": "Zrinka",
+          "last": "Ljutic",
+          "nat": "CRO"
+        },
+        {
+          "rank": 4,
+          "first": "Anna",
+          "last": "Swenn Larsson",
+          "nat": "SWE"
+        },
+        {
+          "rank": 5,
+          "first": "Lara",
+          "last": "Della Mea",
+          "nat": "ITA"
+        },
+        {
+          "rank": 6,
+          "first": "Lara",
+          "last": "Colturi",
+          "nat": "ALB"
+        },
+        {
+          "rank": 7,
+          "first": "Katharina",
+          "last": "Truppe",
+          "nat": "AUT"
+        },
+        {
+          "rank": 7,
+          "first": "Andreja",
+          "last": "Slokar",
+          "nat": "SLO"
+        },
+        {
+          "rank": 9,
+          "first": "Caitlin",
+          "last": "McFarlane",
+          "nat": "FRA"
+        },
+        {
+          "rank": 10,
+          "first": "Amelia",
+          "last": "Smart",
+          "nat": "CAN"
+        },
+        {
+          "rank": 11,
+          "first": "Camille",
+          "last": "Rast",
+          "nat": "SUI"
+        },
+        {
+          "rank": 12,
+          "first": "Marion",
+          "last": "Chevrier",
+          "nat": "FRA"
+        },
+        {
+          "rank": 13,
+          "first": "Anna",
+          "last": "Trocker",
+          "nat": "ITA"
+        },
+        {
+          "rank": 14,
+          "first": "Francesca",
+          "last": "Baruzzi Farriol",
+          "nat": "ARG"
+        },
+        {
+          "rank": 15,
+          "first": "Marie",
+          "last": "Lamure",
+          "nat": "FRA"
+        },
+        {
+          "rank": 16,
+          "first": "Laurence",
+          "last": "St-Germain",
+          "nat": "CAN"
+        },
+        {
+          "rank": 17,
+          "first": "AJ",
+          "last": "Hurt",
+          "nat": "USA"
+        },
+        {
+          "rank": 18,
+          "first": "Katie",
+          "last": "Hensien",
+          "nat": "USA"
+        },
+        {
+          "rank": 19,
+          "first": "Katharina",
+          "last": "Huber",
+          "nat": "AUT"
+        },
+        {
+          "rank": 20,
+          "first": "Aline",
+          "last": "Höpli",
+          "nat": "SUI"
+        },
+        {
+          "rank": 21,
+          "first": "Petra",
+          "last": "Vlhová",
+          "nat": "SVK"
+        },
+        {
+          "rank": 22,
+          "first": "Neja",
+          "last": "Dvornik",
+          "nat": "SLO"
+        },
+        {
+          "rank": 23,
+          "first": "Marta",
+          "last": "Rossetti",
+          "nat": "ITA"
+        },
+        {
+          "rank": 24,
+          "first": "Natalie",
+          "last": "Falch",
+          "nat": "AUT"
+        },
+        {
+          "rank": 25,
+          "first": "Eliane",
+          "last": "Christen",
+          "nat": "SUI"
+        },
+        {
+          "rank": 26,
+          "first": "Cornelia",
+          "last": "Öhlund",
+          "nat": "SWE"
         }
       ]
     }
