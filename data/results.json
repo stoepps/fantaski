@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:21:38Z",
+  "updated": "2027-01-02T13:29:36Z",
   "races": [
     {
       "id": "2026-10-24-w-riesenslalom-solden",
@@ -4749,6 +4749,167 @@
           "first": "Raphael",
           "last": "Lessard",
           "nat": "CAN"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-m-riesenslalom-kranjska-gora",
+      "date": "2027-01-02",
+      "place": "Kranjska Gora",
+      "disc": "Riesenslalom",
+      "g": "m",
+      "source": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131716",
+      "provisional": false,
+      "results": [
+        {
+          "rank": 1,
+          "first": "Diego",
+          "last": "Orecchioni",
+          "nat": "FRA"
+        },
+        {
+          "rank": 2,
+          "first": "Leo",
+          "last": "Anguenot",
+          "nat": "FRA"
+        },
+        {
+          "rank": 3,
+          "first": "Lucas",
+          "last": "Pinheiro Braathen",
+          "nat": "BRA"
+        },
+        {
+          "rank": 4,
+          "first": "Anton",
+          "last": "Grammel",
+          "nat": "GER"
+        },
+        {
+          "rank": 5,
+          "first": "Marco",
+          "last": "Schwarz",
+          "nat": "AUT"
+        },
+        {
+          "rank": 6,
+          "first": "Loic",
+          "last": "Meillard",
+          "nat": "SUI"
+        },
+        {
+          "rank": 7,
+          "first": "Marco",
+          "last": "Odermatt",
+          "nat": "SUI"
+        },
+        {
+          "rank": 8,
+          "first": "Joshua",
+          "last": "Sturm",
+          "nat": "AUT"
+        },
+        {
+          "rank": 9,
+          "first": "Lenz",
+          "last": "Haechler",
+          "nat": "SUI"
+        },
+        {
+          "rank": 9,
+          "first": "Atle Lie",
+          "last": "McGrath",
+          "nat": "NOR"
+        },
+        {
+          "rank": 11,
+          "first": "Luca",
+          "last": "Aerni",
+          "nat": "SUI"
+        },
+        {
+          "rank": 12,
+          "first": "Filippo",
+          "last": "Della Vite",
+          "nat": "ITA"
+        },
+        {
+          "rank": 12,
+          "first": "Jonas",
+          "last": "Stockinger",
+          "nat": "GER"
+        },
+        {
+          "rank": 14,
+          "first": "Oscar Andreas",
+          "last": "Sandvik",
+          "nat": "NOR"
+        },
+        {
+          "rank": 15,
+          "first": "Filip",
+          "last": "Zubcic",
+          "nat": "CRO"
+        },
+        {
+          "rank": 16,
+          "first": "Sam",
+          "last": "Maes",
+          "nat": "BEL"
+        },
+        {
+          "rank": 17,
+          "first": "Flavio",
+          "last": "Vitale",
+          "nat": "FRA"
+        },
+        {
+          "rank": 18,
+          "first": "Stefan",
+          "last": "Brennsteiner",
+          "nat": "AUT"
+        },
+        {
+          "rank": 19,
+          "first": "Isaiah",
+          "last": "Nelson",
+          "nat": "USA"
+        },
+        {
+          "rank": 20,
+          "first": "Fabian",
+          "last": "Gratz",
+          "nat": "GER"
+        },
+        {
+          "rank": 21,
+          "first": "Giovanni",
+          "last": "Borsotti",
+          "nat": "ITA"
+        },
+        {
+          "rank": 22,
+          "first": "Aleix",
+          "last": "Aubert Serracanta",
+          "nat": "ESP"
+        },
+        {
+          "rank": 23,
+          "first": "Freddy",
+          "last": "Carrick-Smith",
+          "nat": "GBR"
+        },
+        {
+          "rank": 24,
+          "first": "Thomas",
+          "last": "Tumler",
+          "nat": "SUI"
+        },
+        {
+          "rank": 25,
+          "first": "Henrik",
+          "last": "Kristoffersen",
+          "nat": "NOR"
         }
       ]
     }
